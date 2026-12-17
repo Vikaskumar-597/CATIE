@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.py[cod]
+.env
+models/*.pth
+models/*.joblib
+models/model_config.json
+input_logs/*
+!input_logs/.gitkeep
+output_reports/*
+!output_reports/.gitkeep
+logs/*
+!logs/.gitkeep
+datasets/training_data.csv
+datasets/demo_training_data.csv
+.pytest_cache/

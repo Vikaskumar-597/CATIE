@@ -1,0 +1,16 @@
+numpy>=1.26,<3
+pandas>=2.1,<3
+scikit-learn>=1.3,<2
+torch>=2.2
+streamlit>=1.30
+reportlab>=4.0
+joblib>=1.3
+python-dateutil>=2.8
+pytest>=7.4
+plotly>=7.0
+kaleido>=1.0
+
+# shap>=0.44 requires numba which is blocked by Device Guard on Python 3.14.
+# CATIE automatically falls back to scaled-feature importance when shap is unavailable.
+# Install only if your environment supports it:
+#   python -m pip install shap
